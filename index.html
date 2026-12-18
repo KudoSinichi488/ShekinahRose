@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shekin Rose</title>
+
+  <!-- Favicons (Desktop, Android & iOS) -->
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="favicon.png">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Style -->
+  <link rel="stylesheet" href="style.css"/>
+
+  <!-- AOS Animate On Scroll -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <div class="logo">SRDP</div>
+  <nav class="nav" id="nav">
+    <a href="#home">Home</a>
+    <a href="#about">About Me</a>
+    <a href="#skills">Skills</a>
+    <a href="#hobbies">Hobbies</a>
+    <a href="#social">Social Media</a>
+  </nav>
+</header>
+
+<!-- MOBILE HAMBURGER -->
+<div class="fixed-hamburger" id="hamburger" onclick="toggleMenu()">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+
+<!-- HERO -->
+<section id="home" class="hero" data-aos="fade-up">
+  <div class="hero-content">
+    <span class="badge">BSIT • SNSU</span>
+    <h1>Hello, I'm <span class="accent">Shekinah Rose Dumas Pegarit</span></h1>
+    <p class="hero-sub">
+      Aspiring IT professional passionate about technology, creativity, and continuous learning.
+    </p>
+    <div class="hero-buttons">
+      <a href="#about" class="btn primary">About Me</a>
+      <a href="#social" class="btn secondary">Social Media</a>
+    </div>
+  </div>
+  <div class="hero-image">
+    <img src="shekk.jpg" alt="Profile Photo" class="avatar-ring">
+  </div>
+</section>
+
+<!-- ABOUT ME -->
+<section id="about" class="section glass" data-aos="fade-up">
+  <h2>About Me</h2>
+  <p class="about-text">
+   I’m a first-year Bachelor of Science in Information Technology (BSIT) student at Surigao del Norte State University (SNSU) and a working student. Managing work and school has taught me to be responsible, organized, and determined, even when things get challenging.
+  </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section glass" data-aos="fade-up">
+  <h2>Skills</h2>
+
+    <div class="skill-card" data-aos="fade-up" data-aos-delay="100">
+      <h3>Tools & Software</h3>
+      <ul>
+        <li>Visual Studio Code</li>
+        <li>Canva & Design Tools</li>
+        <li>Microsoft Office</li>
+      </ul>
+    </div>
+
+    <div class="skill-card" data-aos="fade-up" data-aos-delay="200">
+      <h3>Soft Skills</h3>
+      <ul>
+        <li>Creativity & Attention to Detail</li>
+        <li>Teamwork & Communication</li>
+        <li>Time Management</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- HOBBIES (IMAGES + VIDEO) -->
+<section id="hobbies" class="section glass" data-aos="fade-up">
+  <h2>Hobbies & Interests</h2>
+  <div class="hobbies-grid">
+
+    <!-- Hobby 1: Image -->
+    <div class="hobby-card" data-aos="fade-up">
+      <img class="hobby-img" src="friends.jpg" alt="Hobby 1">
+      <h3>Bonding with Friends</h3>
+      <p>
+        Spending time with my friends—sharing laughs, stories, and fun moments—is what helps me recharge and makes every day more memorable.
+      </p>
+    </div>
+
+    <!-- Hobby 2: Video with Mute/Unmute -->
+    <div class="hobby-card" data-aos="fade-up" data-aos-delay="100">
+      <div class="video-wrapper">
+        <video id="hobbyVideo" class="hobby-video" autoplay muted loop playsinline>
+          <source src="danceshek.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <button id="muteBtn" class="mute-btn" type="button">🔇</button>
+      </div>
+      <h3>Dancing</h3>
+      <p>
+        Dancing keeps me energetic, confident, and happy while letting me move to my favorite songs.
+      </p>
+    </div>
+
+    <!-- Hobby 3: Video with Mute/Unmute -->
+    <div class="hobby-card" data-aos="fade-up" data-aos-delay="100">
+      <div class="video-wrapper">
+        <video id="hobbyVideo" class="hobby-video" autoplay muted loop playsinline>
+          <source src="singing.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <button id="muteBtn" class="mute-btn" type="button">🔇</button>
+      </div>
+      <h3>Singing</h3>
+      <p>
+        I love singing whenever I want to unwind, express myself, and enjoy good music.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- SOCIAL MEDIA -->
+<section id="social" class="section glass" data-aos="fade-up">
+  <h2>Social Media</h2>
+  <p class="social-sub">Let's connect! Feel free to follow or message me on these platforms.</p>
+  <div class="social-grid">
+    <a class="social-card" href="https://www.facebook.com/share/1EEKg4xYYS/?mibextid=wwXIfr" target="_blank">
+      <strong>Facebook</strong>
+      <span>Shekina Rose Dumas Pegarit</span>
+    </a>
+    <a class="social-card" href="https://www.instagram.com/shxkinh?knvt=MTZ2cWlzMXphbWhiZA%3D%3D&utm_source=qr" target="_blank">
+      <strong>Instagram</strong>
+      <span>Shekina Rose</span>
+    </a>
+    <a class="social-card" href="https://www.tiktok.com/@shx_kinah?_r=1&_t=ZS-9CK9cyxvOLs" target="_blank">
+      <strong>TikTok</strong>
+      <span>xhkaivkit</span>
+    </a>
+    <a class="social-card" href="https://youtube.com/@shekinahrosepegarit?si=WO6ZgrS5xF9pm5Hu" target="_blank">
+      <strong>Youtube</strong>
+      <span>ShekinahRosePegarit</span>
+    </a>
+  </div>
+</section>
+
+<footer>
+  © 2026 Shekinah Rose D. Pegarit
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 700,
+    once: false,
+    mirror: true,
+    easing: 'ease-in-out'
+  });
+
+  function toggleMenu() {
+    document.getElementById("nav").classList.toggle("active");
+    document.getElementById("hamburger").classList.toggle("active");
+  }
+
+  document.querySelectorAll("#nav a").forEach(link => {
+    link.addEventListener("click", () => {
+      document.getElementById("nav").classList.remove("active");
+      document.getElementById("hamburger").classList.remove("active");
+    });
+  });
+
+  // Mute/Unmute toggle for hobby video
+  const hobbyVideo = document.getElementById("hobbyVideo");
+  const muteBtn = document.getElementById("muteBtn");
+  if (hobbyVideo && muteBtn) {
+    muteBtn.addEventListener("click", () => {
+      hobbyVideo.muted = !hobbyVideo.muted;
+      muteBtn.textContent = hobbyVideo.muted ? "🔇" : "🔊";
+    });
+  }
+</script>
+</body>
+</html>
