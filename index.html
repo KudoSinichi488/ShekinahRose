@@ -186,15 +186,19 @@
     });
   });
 
-  // Mute/Unmute toggle for hobby video
-const hobbyVideo = document.getElementById("hobbyVideo");
-const muteBtn = document.getElementById("muteBtn");
-if (hobbyVideo && muteBtn) {
-  muteBtn.addEventListener("click", () => {
-    hobbyVideo.muted = !hobbyVideo.muted;
-    btn.textContent = video.muted ? "🔇" : "🔊";
-  });
-}
+
+// Mute/Unmute toggle for ALL hobby videos
+document.querySelectorAll(".video-wrapper").forEach(wrapper => {
+  const video = wrapper.querySelector("video");
+  const btn = wrapper.querySelector(".mute-btn");
+  if (video && btn) {
+    btn.addEventListener("click", () => {
+      video.muted = !video.muted;
+      btn.textContent = video.muted ? "🔇" : "🔊";
+    });
+  }
+});
+  
   
 </script>
 </body>
