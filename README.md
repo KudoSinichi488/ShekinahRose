@@ -1,0 +1,2 @@
+# ShekinahRose
+INTRO TO COMPUTING PROJECT
